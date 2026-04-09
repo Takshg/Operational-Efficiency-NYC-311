@@ -1,0 +1,9 @@
+# Local data and environment files
+data/
+outputs/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
