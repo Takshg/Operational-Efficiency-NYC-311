@@ -1,4 +1,4 @@
-# NYC 311 operational efficiency (STAT 401)
+# NYC 311 operational efficiency
 
 This repository analyzes **NYC 311 service request** data for a **closure cohort**: tickets with **Closed Date** in a fixed window (default **2025-10-01** through **2025-12-12**, set in `distribution_estimation.py`). The focus is **operational efficiency**-how quickly requests close, how **on-time** performance relates to **borough** and **daily closure volume**, and simple **distribution / power** tools at an introductory inference level.
 
